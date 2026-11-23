@@ -1,10 +1,10 @@
 {
   "tramsporen.geojson": {
-    "features": 1560,
-    "bytes": 864896
+    "features": 1564,
+    "bytes": 867946
   },
   "busbanen-osm.geojson": {
-    "features": 1877,
-    "bytes": 836460
+    "features": 1876,
+    "bytes": 836200
   }
 }
